@@ -1,0 +1,7 @@
+customer_id,customer_name,email,city,updated_at
+1,  asha rao ,ASHA@EXAMPLE.COM,Hyderabad,2026-12-01 09:00:00
+2,Ravi Kumar,ravi@example.com,Bengaluru,2026-12-01 09:00:00
+3,Meena Iyer,meena@example.com,Chennai,2026-12-01 09:00:00
+4,John Paul,,Pune,2026-12-01 09:00:00
+5,Sara Khan,sara@example.com,Mumbai,2026-12-01 09:00:00
+2,Ravi Kumar,ravi@example.com,Bengaluru,2026-12-01 09:00:00
